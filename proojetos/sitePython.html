@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Academy - Curso Completo de Python</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'python-blue': '#3776ab',
+                        'python-yellow': '#ffd43b'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-4 sm:px-6 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 bg-python-blue rounded-lg flex items-center justify-center">
+                        <span class="text-white font-bold text-xl">🐍</span>
+                    </div>
+                    <h1 class="text-xl sm:text-2xl font-bold text-gray-800">Python Academy</h1>
+                </div>
+                
+                <div class="flex items-center space-x-4">
+                    <button onclick="scrollToSection('course')" class="bg-python-blue text-white px-6 py-2 rounded-lg font-semibold hover:bg-blue-700 transition-colors">
+                        Ver Curso
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="gradient-bg py-16 sm:py-24">
+        <div class="container mx-auto px-4 sm:px-6 text-center">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-3xl sm:text-5xl font-bold text-gray-800 mb-6 leading-tight">
+                    Aprenda Python do Zero
+                </h2>
+                <p class="text-lg sm:text-xl text-gray-600 mb-8 leading-relaxed">
+                    Curso completo de Python para iniciantes. Aprenda programação de forma prática 
+                    com projetos reais e metodologia comprovada.
+                </p>
+                
+                <div class="flex flex-wrap justify-center items-center gap-6 mb-8 text-sm">
+                    <div class="flex items-center bg-white px-4 py-2 rounded-lg shadow-sm">
+                        <span class="text-python-blue mr-2">📚</span>
+                        <span class="font-medium">10 capítulos em PDF</span>
+                    </div>
+                    <div class="flex items-center bg-white px-4 py-2 rounded-lg shadow-sm">
+                        <span class="text-python-blue mr-2">💻</span>
+                        <span class="font-medium">Projetos práticos</span>
+                    </div>
+                    <div class="flex items-center bg-white px-4 py-2 rounded-lg shadow-sm">
+                        <span class="text-python-blue mr-2">🎓</span>
+                        <span class="font-medium">Certificado de conclusão</span>
+                    </div>
+                </div>
+
+                <button onclick="scrollToSection('course')" class="bg-python-blue text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-blue-700 transition-colors shadow-lg">
+                    Ver Detalhes do Curso
+                </button>
+                
+                <p class="text-sm text-gray-500 mt-4">Acesso vitalício • Suporte incluído • Garantia de satisfação</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Python Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4 sm:px-6">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center mb-12">
+                    <h3 class="text-2xl sm:text-3xl font-bold text-gray-800 mb-4">
+                        Por que aprender Python?
+                    </h3>
+                    <p class="text-lg text-gray-600">
+                        Python é uma das linguagens mais populares e versáteis do mundo
+                    </p>
+                </div>
+                
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-gray-50 p-6 rounded-lg text-center">
+                        <div class="text-4xl mb-4">🚀</div>
+                        <h4 class="font-bold text-lg mb-3">Fácil de Aprender</h4>
+                        <p class="text-gray-600">Sintaxe simples e intuitiva, ideal para iniciantes em programação</p>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg text-center">
+                        <div class="text-4xl mb-4">💼</div>
+                        <h4 class="font-bold text-lg mb-3">Alta Demanda</h4>
+                        <p class="text-gray-600">Usado em desenvolvimento web, ciência de dados, automação e IA</p>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg text-center">
+                        <div class="text-4xl mb-4">🌍</div>
+                        <h4 class="font-bold text-lg mb-3">Comunidade Ativa</h4>
+                        <p class="text-gray-600">Grande comunidade de desenvolvedores e vasta documentação</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Course Section -->
+    <section id="course" class="gradient-bg py-16">
+        <div class="container mx-auto px-4 sm:px-6">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center mb-12">
+                    <h3 class="text-2xl sm:text-3xl font-bold text-gray-800 mb-4">
+                        Conteúdo do Curso
+                    </h3>
+                    <p class="text-lg text-gray-600">
+                        Aprenda Python de forma estruturada e prática
+                    </p>
+                </div>
+
+                <div class="grid lg:grid-cols-2 gap-12 items-start">
+                    <div>
+                        <div class="space-y-4">
+                            <div class="bg-white p-4 rounded-lg shadow-sm">
+                                <h4 class="font-bold text-base mb-2 text-python-blue">Capítulo 1: Início</h4>
+                            </div>
+                            <div class="bg-white p-4 rounded-lg shadow-sm">
+                                <h4 class="font-bold text-base mb-2 text-python-blue">Capítulo 2: Dominando a Programação</h4>
+                                <p class="text-gray-600 text-sm">Variáveis e Tipos de Dados em Python</p>
+                            </div>
+                            <div class="bg-white p-4 rounded-lg shadow-sm">
+                                <h4 class="font-bold text-base mb-2 text-python-blue">Capítulo 3: Operadores e Estruturas Condicionais</h4>
+                            </div>
+                            <div class="bg-white p-4 rounded-lg shadow-sm">
+                                <h4 class="font-bold text-base mb-2 text-python-blue">Capítulo 4: Estruturas de Repetição (Loops)</h4>
+                            </div>
+                            <div class="bg-white p-4 rounded-lg shadow-sm">
+                                <h4 class="font-bold text-base mb-2 text-python-blue">Capítulo 5: Desvendando Listas, Tuplas e Dicionários</h4>
+                            </div>
+                            <div class="bg-white p-4 rounded-lg shadow-sm">
+                                <h4 class="font-bold text-base mb-2 text-python-blue">Capítulo 6: Funções e Modularização</h4>
+                                <p class="text-gray-600 text-sm">Construindo Blocos de Código Reutilizáveis</p>
+                            </div>
+                            <div class="bg-white p-4 rounded-lg shadow-sm">
+                                <h4 class="font-bold text-base mb-2 text-python-blue">Capítulo 7: Manipulação de Arquivos</h4>
+                                <p class="text-gray-600 text-sm">Tornando Seus Dados Persistentes</p>
+                            </div>
+                            <div class="bg-white p-4 rounded-lg shadow-sm">
+                                <h4 class="font-bold text-base mb-2 text-python-blue">Capítulo 8: Programação Orientada a Objetos (POO)</h4>
+                                <p class="text-gray-600 text-sm">Modelando o Mundo Real em Código</p>
+                            </div>
+                            <div class="bg-white p-4 rounded-lg shadow-sm">
+                                <h4 class="font-bold text-base mb-2 text-python-blue">Capítulo 9: Módulos e Bibliotecas em Python</h4>
+                                <p class="text-gray-600 text-sm">Desvendando Superpoderes da Comunidade</p>
+                            </div>
+                            <div class="bg-white p-4 rounded-lg shadow-sm">
+                                <h4 class="font-bold text-base mb-2 text-python-blue">Capítulo 10: Desvendando o Python</h4>
+                                <p class="text-gray-600 text-sm">Do Básico ao Projeto Final</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl p-8 shadow-lg">
+                        <div class="text-center mb-6">
+                            <div class="text-5xl mb-4">🐍</div>
+                            <h4 class="text-2xl font-bold mb-2 text-gray-800">Python Completo</h4>
+                            <p class="text-gray-600 mb-6">Curso online com certificado</p>
+                        </div>
+                        
+                        <div class="space-y-4 mb-6">
+                            <div class="flex items-center">
+                                <span class="text-python-blue mr-3">✓</span>
+                                <span class="text-gray-700">10 capítulos completos em PDF</span>
+                            </div>
+                            <div class="flex items-center">
+                                <span class="text-python-blue mr-3">✓</span>
+                                <span class="text-gray-700">Projeto final prático</span>
+                            </div>
+                            <div class="flex items-center">
+                                <span class="text-python-blue mr-3">✓</span>
+                                <span class="text-gray-700">Conteúdo didático estruturado</span>
+                            </div>
+                            <div class="flex items-center">
+                                <span class="text-python-blue mr-3">✓</span>
+                                <span class="text-gray-700">Suporte via email</span>
+                            </div>
+                            <div class="flex items-center">
+                                <span class="text-python-blue mr-3">✓</span>
+                                <span class="text-gray-700">Certificado de conclusão</span>
+                            </div>
+                        </div>
+
+                        <div class="text-center mb-6">
+                            <div class="text-3xl font-bold text-python-blue mb-2">R$ 9,90</div>
+                            <div class="text-sm text-gray-500">Pagamento único</div>
+                        </div>
+                        
+                        <a href="https://pay.kiwify.com.br/TZZjo5e" target="_blank" class="block w-full bg-python-blue text-white py-4 rounded-lg text-lg font-semibold hover:bg-blue-700 transition-colors text-center">
+                            Inscrever-se no Curso
+                        </a>
+                        
+                        <p class="text-xs text-gray-500 text-center mt-4">
+                            Acesso vitalício • Garantia de 30 dias
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+    <!-- FAQ -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4 sm:px-6">
+            <div class="text-center mb-12">
+                <h3 class="text-2xl sm:text-3xl font-bold text-gray-800 mb-4">Perguntas Frequentes</h3>
+            </div>
+            
+            <div class="max-w-3xl mx-auto space-y-4">
+                <div class="border border-gray-200 rounded-lg">
+                    <button class="w-full text-left p-6 focus:outline-none" onclick="toggleFAQ(0)">
+                        <div class="flex justify-between items-center">
+                            <h4 class="font-semibold text-gray-800">Preciso ter conhecimento prévio em programação?</h4>
+                            <span id="faqIcon0" class="text-python-blue text-xl font-bold">+</span>
+                        </div>
+                    </button>
+                    <div id="faqAnswer0" class="hidden px-6 pb-6">
+                        <p class="text-gray-600">Não! O curso é desenvolvido para iniciantes. Começamos do básico e avançamos gradualmente.</p>
+                    </div>
+                </div>
+
+                <div class="border border-gray-200 rounded-lg">
+                    <button class="w-full text-left p-6 focus:outline-none" onclick="toggleFAQ(1)">
+                        <div class="flex justify-between items-center">
+                            <h4 class="font-semibold text-gray-800">Quanto tempo tenho para concluir o curso?</h4>
+                            <span id="faqIcon1" class="text-python-blue text-xl font-bold">+</span>
+                        </div>
+                    </button>
+                    <div id="faqAnswer1" class="hidden px-6 pb-6">
+                        <p class="text-gray-600">O acesso é vitalício. Você pode estudar no seu próprio ritmo, sem pressa.</p>
+                    </div>
+                </div>
+
+                <div class="border border-gray-200 rounded-lg">
+                    <button class="w-full text-left p-6 focus:outline-none" onclick="toggleFAQ(2)">
+                        <div class="flex justify-between items-center">
+                            <h4 class="font-semibold text-gray-800">Como funciona o suporte?</h4>
+                            <span id="faqIcon2" class="text-python-blue text-xl font-bold">+</span>
+                        </div>
+                    </button>
+                    <div id="faqAnswer2" class="hidden px-6 pb-6">
+                        <p class="text-gray-600">Oferecemos suporte via email para dúvidas sobre o conteúdo do curso.</p>
+                    </div>
+                </div>
+
+                <div class="border border-gray-200 rounded-lg">
+                    <button class="w-full text-left p-6 focus:outline-none" onclick="toggleFAQ(3)">
+                        <div class="flex justify-between items-center">
+                            <h4 class="font-semibold text-gray-800">Recebo certificado ao final?</h4>
+                            <span id="faqIcon3" class="text-python-blue text-xl font-bold">+</span>
+                        </div>
+                    </button>
+                    <div id="faqAnswer3" class="hidden px-6 pb-6">
+                        <p class="text-gray-600">Sim! Você recebe um certificado digital de conclusão após completar todas as aulas.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="bg-gray-800 text-white py-16">
+        <div class="container mx-auto px-4 sm:px-6 text-center">
+            <div class="max-w-2xl mx-auto">
+                <h3 class="text-2xl sm:text-3xl font-bold mb-6">
+                    Pronto para começar?
+                </h3>
+                <p class="text-lg mb-8 text-gray-300">
+                    Comece sua jornada na programação Python hoje mesmo.
+                </p>
+                
+                <a href="https://pay.kiwify.com.br/TZZjo5e" target="_blank" class="bg-python-blue text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-blue-700 transition-colors shadow-lg inline-block">
+                    Inscrever-se no Curso - R$ 9,90
+                </a>
+                
+                <p class="text-sm text-gray-400 mt-6">
+                    Acesso vitalício • Garantia de 30 dias • Suporte incluído
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="container mx-auto px-6 text-center">
+            <div class="flex items-center justify-center space-x-2 mb-4">
+                <div class="w-8 h-8 bg-python-blue rounded-lg flex items-center justify-center">
+                    <span class="text-white font-bold">🐍</span>
+                </div>
+                <h4 class="text-xl font-bold">Python Academy</h4>
+            </div>
+            <p class="text-gray-400 mb-4">Aprenda Python de forma prática e eficiente</p>
+            <div class="text-sm text-gray-500">
+                <p>&copy; 2024 Python Academy. Todos os direitos reservados.</p>
+                <p class="mt-2">Contato: cavalcanteairon32@gmail.com | WhatsApp: (11) 98885-3773</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function scrollToSection(sectionId) {
+            document.getElementById(sectionId).scrollIntoView({
+                behavior: 'smooth',
+                block: 'start'
+            });
+        }
+
+        function toggleFAQ(index) {
+            const answer = document.getElementById(`faqAnswer${index}`);
+            const icon = document.getElementById(`faqIcon${index}`);
+            
+            if (answer.classList.contains('hidden')) {
+                answer.classList.remove('hidden');
+                icon.textContent = '-';
+            } else {
+                answer.classList.add('hidden');
+                icon.textContent = '+';
+            }
+        }
+
+        function purchaseCourse() {
+            // Simular processo de compra
+            if (confirm('Confirmar inscrição no Curso Python Completo por R$ 9,90?\n\n✓ 10 capítulos em PDF\n✓ Projeto final prático\n✓ Certificado de conclusão\n✓ Acesso vitalício\n✓ Garantia de 30 dias')) {
+                alert('Inscrição confirmada!\n\nVocê receberá as informações de acesso por email em breve.\n\nObrigado por escolher a Python Academy!');
+                
+                // Scroll para o topo
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+        }
+
+        // Adicionar efeito de scroll suave
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'97ebac05d49fca5d',t:'MTc1NzgwODczOC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
